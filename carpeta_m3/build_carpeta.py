@@ -25,7 +25,7 @@ out = []
 for pi, pg in enumerate(pages):
     head = '<div class="kicker">Anexo · Diagnóstico de marca (Momento 2)</div>' + ('<h2>Anexo · Momento 2</h2>' if pi == 0 else '')
     body = "\n".join(h for _, h, _ in pg)
-    out.append(f'<section class="page anexo">{head}{body}<div class="folio"><span>Anexo · Momento 2</span><span>{25 + pi}</span></div></section>')
+    out.append(f'<section class="page anexo">{head}{body}<div class="folio"><span>Anexo · Momento 2</span><span>{29 + pi}</span></div></section>')
 src = open("carpeta_src.html", encoding="utf8").read()
 css = "<style>.anexo p{font-size:8.6pt;line-height:1.45;margin-bottom:2mm}.anexo h3{margin-top:3mm}.anexo h4{margin-top:3mm}</style>"
 open("build/carpeta.html", "w", encoding="utf8").write(src.replace("<!--ANEXO-->", css + "\n".join(out)))
